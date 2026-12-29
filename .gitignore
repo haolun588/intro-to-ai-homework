@@ -1,0 +1,12 @@
+__pycache__/
+.venv/
+*.pyc
+outputs/
+*.pth
+*.npy
+*.zip
+hw*/dataset/*
+hw*/saved_models/*
+hw1-kmeans/labels.csv
+hw4-ai-image-detection/splits/
+hw4-ai-image-detection/*_labels*.csv

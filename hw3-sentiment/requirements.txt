@@ -1,0 +1,2 @@
+# Course-required dependency entry point. Install the CUDA wheel first; see README.
+-r requirements/train.txt
